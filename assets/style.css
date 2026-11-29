@@ -114,14 +114,30 @@ footer {
 .profile p, .profile ul { max-width: 44em; }
 .profile li { margin: .3rem 0; }
 h3 { font-size: .95rem; color: var(--muted); margin: 1.4rem 0 .4rem; }
-.cv { display: grid; grid-template-columns: 10.5rem 1fr; gap: .45rem 1.2rem; margin: 0; }
-.cv dt { white-space: nowrap; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
-.cv dd { margin: 0; }
+/* CV: a sober timeline (2026-11-29). Date column, then a thin rule with a dot per entry;
+   entries still running ("現在" / "present") get a filled accent dot. */
+.cv { display: grid; grid-template-columns: 10.5rem 1fr; gap: 0 1.2rem; margin: 0 0 .4rem; }
+.cv dt { white-space: nowrap; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; padding: .15rem 0 .75rem; text-align: right; }
+.cv dd { margin: 0; position: relative; padding: .05rem 0 .75rem 1.3rem; border-left: 2px solid var(--line); }
+.cv dd::before { content: ""; position: absolute; left: -6px; top: .55rem; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); border: 2px solid #b9c3c8; }
+.cv dd.now::before { background: var(--accent); border-color: var(--accent); }
+.cv dt.now { color: var(--accent); font-weight: 600; }
+.cv dd:last-of-type { border-left-color: transparent; background: linear-gradient(var(--line), var(--line)) 0 0 / 2px .8rem no-repeat; margin-left: -2px; padding-left: calc(1.3rem + 2px); }
+.cv dd:last-of-type::before { left: -4px; }
 .cv b { font-weight: 600; }
 .cv .note { color: var(--muted); font-size: .9rem; }
 .cv .kw { word-break: keep-all; overflow-wrap: anywhere; }
 .cv .nw { white-space: nowrap; }
-@media (max-width: 560px) { .cv { grid-template-columns: 1fr; gap: 0; } .cv dd { margin-bottom: .7rem; } }
+.cv-toc { display: flex; flex-wrap: wrap; gap: .4rem .5rem; margin: -.4rem 0 1.6rem; }
+.cv-toc a { font-size: .85rem; text-decoration: none; color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: .15rem .8rem; }
+.cv-toc a:hover { background: var(--accent-soft); border-color: var(--accent-soft); }
+h2[id] { scroll-margin-top: 4.5rem; }
+@media (max-width: 560px) {
+  .cv { grid-template-columns: 1fr; }
+  .cv dt { text-align: left; padding: 0 0 0 1.3rem; border-left: 2px solid var(--line); }
+  .cv dd:last-of-type { background: none; border-left-color: var(--line); margin-left: 0; padding-left: 1.3rem; }
+  .cv dd:last-of-type::before { left: -6px; }
+}
 .pub .ref { padding-left: 1.6em; text-indent: -1.6em; }
 .pub .ref b { font-weight: 600; }
 .acts { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .35rem; }
