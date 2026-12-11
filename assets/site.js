@@ -19,6 +19,9 @@ document.querySelectorAll(".email").forEach((el) => {
   const year = document.getElementById("f-year");
   const status = document.getElementById("status");
   let tab = "all";
+  let fy = ""; // fiscal year picked in the achievements chart
+  // On narrow screens the chart scrolls sideways: start at the latest years.
+  document.querySelectorAll(".ach-scroll").forEach((el) => (el.scrollLeft = el.scrollWidth));
 
   // Keep the original title HTML so highlighting can be reset.
   items.forEach((li) => {
@@ -40,6 +43,7 @@ document.querySelectorAll(".email").forEach((el) => {
         (!ref.checked || d.ref === "1") &&
         (!inv.checked || d.inv === "1") &&
         (!year.value || d.year === year.value) &&
+        (!fy || d.fy === fy) &&
         terms.every((t) => d.text.includes(t));
       li.hidden = !ok;
       if (ok) shown++;
@@ -56,14 +60,15 @@ document.querySelectorAll(".email").forEach((el) => {
       s.hidden = vis === 0;
       s.querySelector(".count").textContent = vis;
     });
-    bars.forEach((b) => b.classList.toggle("on", b.dataset.year === year.value));
+    bars.forEach((b) => b.classList.toggle("on", b.dataset.fy === fy));
     const tl = document.getElementById("tl");
-    if (tl) { tl.dataset.tab = tab; tl.classList.toggle("picked", !!year.value); }
+    if (tl) { tl.dataset.tab = tab; tl.classList.toggle("picked", !!fy); }
     status.textContent = `${shown} ${status.dataset.shown}`;
     const params = new URLSearchParams();
     if (q.value) params.set("q", q.value);
     if (tab !== "all") params.set("type", tab);
     if (year.value) params.set("year", year.value);
+    if (fy) params.set("fy", fy);
     try {
       history.replaceState(null, "", params.toString() ? `?${params}` : location.pathname);
     } catch (e) { /* e.g. inside the single-file preview */ }
@@ -78,18 +83,21 @@ document.querySelectorAll(".email").forEach((el) => {
   );
   bars.forEach((b) => {
     const pick = () => {
-      year.value = year.value === b.dataset.year ? "" : b.dataset.year;
+      fy = fy === b.dataset.fy ? "" : b.dataset.fy;
+      if (fy) year.value = ""; // calendar-year select and fiscal-year column do not combine
       apply();
     };
     b.addEventListener("click", pick);
     b.addEventListener("keydown", (e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), pick()));
   });
-  [q, first, ref, inv, year].forEach((el) => el.addEventListener("input", apply));
+  [q, first, ref, inv].forEach((el) => el.addEventListener("input", apply));
+  year.addEventListener("input", () => { if (year.value) fy = ""; apply(); });
 
   // Restore state from the URL so filtered views can be linked.
   const p = new URLSearchParams(location.search);
   if (p.get("q")) q.value = p.get("q");
   if (p.get("year")) year.value = p.get("year");
+  if (p.get("fy")) fy = p.get("fy");
   const t = p.get("type");
   if (t) tabs.find((b) => b.dataset.tab === t)?.click();
   apply();
