@@ -1,0 +1,102 @@
+# Tadahiro Shimotsukasa（下司 忠大）
+
+> Personal website of Tadahiro Shimotsukasa (下司忠大), Lecturer in Psychology at Rissho University, Tokyo. Personality psychology: the Dark Triad, the Big Five, and the personality of a particular individual. The site hosts Japanese versions of psychological scales he developed or adapted, with their instructions, response options, items, and the articles to cite.
+
+The item texts are in Japanese and are on the Japanese page only. When a scale is used, cite the reference listed for it (not this website).
+
+## 日本語版心理尺度（Japanese versions of psychological scales）
+
+- [一覧（項目・教示文・引用文献）](https://stadahiro.github.io/ja/measures.html): 全12尺度。「詳細を表示」に教示文・回答形式・項目内容・項目の構成。
+- [English list](https://stadahiro.github.io/measures.html): names and references only.
+
+### 日本語版Big Five Inventory-2 (BFI-2-J)
+- URL: https://stadahiro.github.io/ja/measures.html#bfi-2-j
+- English name: Japanese adaptation of the Big Five Inventory-2 (BFI-2-J)
+- 形式: 60項目，5件法
+- 概要: Big Five Inventory-2（BFI-2; Soto & John, 2017）の日本語版である。Big Fiveの5領域（外向性，協調性，勤勉性，否定的情動性，開放性）の個人差を，各12項目，計60項目で測定する。各領域は3つのファセット（各4項目）に分かれる。30項目と15項目の短縮版（BFI-2-S-J，BFI-2-XS-J）もある（吉野他，2026）。
+- 引用: Yoshino, S., Shimotsukasa, T., Oshio, A., Hashimoto, Y., Ueno, Y., Mieda, T., Migiwa, I., Sato, T., Kawamoto, S., Soto, C. J., & John, O. P. (2022). A validation of the Japanese adaptation of the Big Five Inventory-2. Frontiers in Psychology, 13, 924351. https://doi.org/10.3389/fpsyg.2022.924351
+- 引用: 吉野 伸哉・下司 忠大・橋本 泰央・上野 雄己・三枝 高大・小塩 真司（2026）．日本語版Big Five Inventory-2の短縮版の検討　心理学研究，96（6），406–416. https://doi.org/10.4992/jjpsy.96.24214
+
+### 日本語版心理的特権意識尺度 (JaPES)
+- URL: https://stadahiro.github.io/ja/measures.html#japes
+- English name: JaPES
+- 形式: 9項目，7件法
+- 概要: Psychological Entitlement Scale（PES; Campbell et al., 2004）の日本語版である。心理的特権意識（psychological entitlement）は，自分は他者よりも多くを得るに値し，多くを得る権利を持っているという，安定して一貫した感覚である。原版と同じ9項目で構成される。
+- 引用: 下司 忠大・小塩 真司（2016）．特権意識の構造と特徴──3つの特権意識に注目して──　パーソナリティ研究，24（3），179–189. https://doi.org/10.2132/personality.24.179
+
+### 日本語版Narcissistic Admiration and Rivalry Questionnaire (NARQ-J)
+- URL: https://stadahiro.github.io/ja/measures.html#narq-j
+- English name: Japanese Version of the Narcissistic Admiration and Rivalry Questionnaire (NARQ-J)
+- 形式: 18項目，6件法
+- 概要: Narcissistic Admiration and Rivalry Questionnaire（NARQ; Back et al., 2013）の日本語版である。誇大型の自己愛傾向の個人差を，自己愛的賞賛と自己愛的敵対の2側面から測定する。賞賛は自己呈示や能力の誇示によって地位を得ようとする傾向，敵対は他者の卑下や敵意によって自分の地位を守ろうとする傾向である。日本語版は賞賛8項目，敵対4項目の計12項目で構成される（原版は18項目）。
+- 引用: 下司 忠大・小塩 真司（2026）．日本語版Narcissistic Admiration and Rivalry Questionnaire（NARQ-J）の作成　立正大学心理学研究所紀要，24，17–24.
+
+### 日本語版スパイト傾向尺度（SS-J）
+- URL: https://stadahiro.github.io/ja/measures.html#ss-j
+- English name: Japanese version of the Spitefulness Scale (SS-J)
+- 形式: 15項目，5件法
+- 概要: スパイト傾向尺度（Marcus et al., 2014）の日本語版である。スパイト傾向（spitefulness）は，自分自身の目標や利益を犠牲にしてでも他者に危害を与えようとする心理特性である。原版の17項目から2項目を除いた15項目で構成される。
+- 引用: 増井 啓太・下司 忠大（2026）．日本語版スパイト傾向尺度の作成　心理学研究，97（1），30–38. https://doi.org/10.4992/jjpsy.97.24229
+
+### 全般的集団同一視傾向尺度 (GGIT)
+- URL: https://stadahiro.github.io/ja/measures.html#ggit
+- English name: General Group Identification Tendency Scale (GGIT)
+- 形式: 12項目，5件法
+- 概要: 全般的集団同一視傾向（general group identification tendency: GGIT）は，「集団の種類を問わず，複数の内集団全般に対して同一視しやすい程度」と定義される（松木・下司，2020）。性別や国籍のような属性集団と，学校やクラブのような達成集団の両方を対象に，その個人差を1因子12項目で測定する。
+- 引用: 松木 祐馬・下司 忠大（2020）．全般的集団同一視傾向尺度（GGIT）の作成と信頼性・妥当性の検証　パーソナリティ研究，29（2），47–49. https://doi.org/10.2132/personality.29.2.1
+
+### 日本語版Short Dark Triad (SD3-J)
+- URL: https://stadahiro.github.io/ja/measures.html#sd3-j
+- English name: Japanese Version of the Short Dark Triad (SD3-J)
+- 形式: 27項目，5件法
+- 概要: Short Dark Triad（SD3; Jones & Paulhus, 2014）の日本語版である。Dark Triadは，マキャベリアニズム（他者操作性，冷笑的世界観），自己愛傾向（優越感，特権意識，自己顕示），サイコパシー傾向（浅薄な情動，共感性の欠如，衝動性）という，社会的に嫌われやすい3特性の総称である。3特性の個人差を，各9項目，計27項目で測定する。
+- 引用: 下司 忠大・小塩 真司（2017）．日本語版Short Dark Triad（SD3-J）の作成　パーソナリティ研究，26（1），12–22. https://doi.org/10.2132/personality.26.1.2
+
+### 日本語版個人的態度安定性尺度 (PASS-J)
+- URL: https://stadahiro.github.io/ja/measures.html#pass-j
+- English name: Japanese version of the Personal Attitude Stability Scale (PASS-J)
+- 形式: 11項目，5件法
+- 概要: Personal Attitude Stability Scale（PASS; Xu et al., 2020）の日本語版である。態度の安定性は，態度を変えさせようとする外部からの働きかけがなくても，態度が長期にわたって変わらずに安定している程度を指し，被説得性とは区別される。本尺度は，自分の態度の安定性についての知覚の個人差を，1因子11項目で測定する。
+- 引用: 松木 祐馬・下司 忠大（2023）．日本語版個人的態度安定性尺度（PASS-J）の作成　心理学研究，94（2），160–169. https://doi.org/10.4992/jjpsy.94.21240
+
+### 日本語版Short Form of the Five-Factor Narcissism Inventory
+- URL: https://stadahiro.github.io/ja/measures.html#ffni-short-form-j
+- English name: Short form of the five-factor narcissism inventory: A Japanese adaptation
+- 形式: 60項目
+- 概要: Short Form of the Five-Factor Narcissism Inventory（FFNI-SF; Sherman et al., 2015）の日本語版である。ナルシシズムの個人差を，パーソナリティの5因子モデルにもとづく15の下位尺度（各4項目，計60項目）で測定する。特権意識や自己顕示などの誇大ナルシシズムと，恥や賞賛欲求などの脆弱ナルシシズムの得点も算出できる。
+- 引用: Dai, Q., Shimotsukasa, T., & Oshio, A. (2021). Short form of the five-factor narcissism inventory: A Japanese adaptation. Cogent Psychology, 8(1), 1935533. https://doi.org/10.1080/23311908.2021.1935533
+
+### 日本語版勇気尺度
+- URL: https://stadahiro.github.io/ja/measures.html#cm-j
+- English name: Japanese version of Courage Measure (CM-J)
+- 形式: 6項目，7件法
+- 概要: Courage Measure（Norton & Weiss, 2009）の6項目版（Howard & Alipour, 2014）の日本語版である。勇気は「恐怖を感じながらもそれに耐え，屈しないこと」と定義され（Norton & Weiss, 2009），恐怖を感じないこととは区別される。日常的に勇気を示す傾向の個人差を，1因子6項目で測定する。
+- 引用: 下司 忠大・吉野 伸哉・小塩 真司（2023）．日本語版勇気尺度の作成──項目反応理論を用いた尺度構成──　心理学研究，94（1），43–53. https://doi.org/10.4992/jjpsy.94.21234
+
+### 日本語版強欲傾向尺度
+- URL: https://stadahiro.github.io/ja/measures.html#dispositional-greed-scale-j
+- English name: Japanese version of the Dispositional Greed Scale
+- 形式: 7項目，5件法
+- 概要: 強欲傾向尺度（Seuntjens et al., 2015）の日本語版である。強欲（greed）は，より多くを求め続け，現状に満足しない傾向であり，お金や物だけでなく，地位や権力のような非物質的なものへの欲求も含む。特性としての強欲の個人差を7項目で測定する。
+- 引用: 増井 啓太・下司 忠大・澤田 匡人・小塩 真司（2018）．日本語版強欲傾向尺度の作成　心理学研究，88（6），566–573. https://doi.org/10.4992/jjpsy.88.16240
+
+### 日本語版Varieties of Sadistic Tendencies (VAST-J)
+- URL: https://stadahiro.github.io/ja/measures.html#vast-j
+- English name: Japanese Version of the Varieties of Sadistic Tendencies (VAST-J)
+- 形式: 16項目，5件法
+- 概要: Varieties of Sadistic Tendencies（VAST; Paulhus & Jones, 2015）の日本語版である。サディズムは，他者が苦しむことに喜びを感じることである。日常的サディズムの個人差を，直接性サディズム（9項目）と代理性サディズム（7項目）の2側面，計16項目で測定する。
+- 引用: 下司 忠大・小塩 真司（2016）．日本語版Varieties of Sadistic Tendencies(VAST-J)の作成-因子構造およびHEXACOとの関連性-　日本パーソナリティ心理学会 第25回大会
+
+### 日本語版改訂非緩和共同性尺度
+- URL: https://stadahiro.github.io/ja/measures.html#revised-unmitigated-communion-scale-j
+- English name: Japanese version of the Revised Unmitigated Communion Scale
+- 形式: 9項目，5件法
+- 概要: Revised Unmitigated Communion Scale（RUCS; Fritz & Helgeson, 1998）の日本語版である。非緩和共同性（unmitigated communion）は，「自己を蔑ろにして他者を重要視する傾向性」と定義される（Helgeson & Fritz, 1998）。他者の問題に過剰に関わろうとする傾向の個人差を，1因子9項目で測定する。
+- 引用: 萩原 千晶・下司 忠大・小塩 真司（2022）．日本語版改訂非緩和共同性尺度の作成　心理学研究，93（2），120–128. https://doi.org/10.4992/jjpsy.93.20216
+
+## Other pages
+
+- [Home](https://stadahiro.github.io/) / [ホーム](https://stadahiro.github.io/ja/)
+- [Research](https://stadahiro.github.io/research.html) / [研究](https://stadahiro.github.io/ja/research.html)
+- [Publications](https://stadahiro.github.io/publications.html) / [業績](https://stadahiro.github.io/ja/publications.html)
+- [CV](https://stadahiro.github.io/cv.html) / [経歴](https://stadahiro.github.io/ja/cv.html)

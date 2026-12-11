@@ -132,6 +132,7 @@ h3 { font-size: .95rem; color: var(--muted); margin: 1.4rem 0 .4rem; }
 .cv-toc a { font-size: .85rem; text-decoration: none; color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: .15rem .8rem; }
 .cv-toc a:hover { background: var(--accent-soft); border-color: var(--accent-soft); }
 h2[id] { scroll-margin-top: 4.5rem; }
+.scale > a[id] { display: block; scroll-margin-top: 4.5rem; } /* old #m1.. anchors */
 @media (max-width: 560px) {
   .cv { grid-template-columns: 1fr; }
   .cv dt { text-align: left; padding: 0 0 0 1.3rem; border-left: 2px solid var(--line); }
