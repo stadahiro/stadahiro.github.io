@@ -201,8 +201,9 @@ h2::before { content: ""; width: .55rem; height: .55rem; border-radius: 2px; bac
 .ach.picked .fcol:not(.on) { opacity: .4; }
 .ach[data-tab="paper"] rect.k:not([data-k="paper"]), .ach[data-tab="book"] rect.k:not([data-k="book"]),
 .ach[data-tab="pres"] rect.k:not([data-k="intl"]):not([data-k="dom"]) { opacity: .12; }
-.ach .credit { margin: .3rem 0 0; font-size: .72rem; color: #888; text-align: right; }
-.ach .credit a { color: inherit; }
+.ach-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; margin-top: .3rem; font-size: .72rem; color: #888; }
+.ach-foot p { margin: 0; }
+.ach-foot a { color: inherit; }
 
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 /* Japanese: wrap at phrase boundaries instead of mid-word (Chrome/Edge; others fall back to normal). */
