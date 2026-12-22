@@ -164,6 +164,10 @@ h2::before { content: ""; width: .55rem; height: .55rem; border-radius: 2px; bac
 .news li { display: grid; grid-template-columns: 4.6rem 1fr; gap: .8rem; padding: .45rem 0; border-bottom: 1px dashed var(--line); }
 .news li:first-child span::after { content: "NEW"; margin-left: .5rem; font-size: .65rem; font-weight: 700; letter-spacing: .05em;
   color: #fff; background: var(--warm); border-radius: 3px; padding: .05rem .35rem; vertical-align: .15em; }
+.news-all li:first-child span::after { content: none; }
+.news-all h2 { scroll-margin-top: 5rem; }
+.news-more { margin: .6rem 0 0; font-size: .9rem; }
+.news-years { display: flex; flex-wrap: wrap; gap: .3rem .9rem; }
 .news time { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 600; font-size: .9rem; }
 .pub { transition: background .2s; border-radius: 6px; padding-left: .5rem; padding-right: .5rem; margin: 0 -.5rem; }
 .pub:hover { background: color-mix(in srgb, var(--accent-soft) 45%, transparent); }
